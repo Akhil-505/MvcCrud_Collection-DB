@@ -1,0 +1,6 @@
+﻿@model IEnumerable<Product>
+@foreach(Product product in @Model)
+{
+    <p>@product.Pid @product.PName  @product.Price</p>
+    <br />
+}

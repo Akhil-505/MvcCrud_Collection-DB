@@ -1,0 +1,16 @@
+﻿@model Product
+<form asp-action="Get" asp-controller="Product" method="post">
+Enter Id=<input type="number" name="id" />
+<br/>
+<input type="submit" value="Get" />
+<br/>
+</form>
+
+@if (Model != null)
+{
+    <p>Product Id=@Model.Pid</p>
+<br/>
+<p>Product Name=@Model.PName</p>
+<br/>
+    <p>Price=@Model.Price</p>
+}

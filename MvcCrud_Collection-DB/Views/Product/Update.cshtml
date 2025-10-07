@@ -1,0 +1,14 @@
+﻿@model bool
+<form asp-action="Update" asp-controller="Product" method="post">
+    Enter Id=<input type="number" name="Pid" />
+    <br />
+    Enter Name=<input type="text" name="PName" />
+    <br />
+    Enter Price=<input type="number" name="Price" />
+    <input type="submit" value="Update" />
+    <br />
+</form>
+@if (@Model)
+{
+    <p>Product Updated Succesfully</p>
+}

@@ -1,0 +1,23 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a asp-action="ShowAll" asp-controller="Product">Show All</a>
+            <a asp-action="Get" asp-controller="Product">Get_By_Id</a>
+            <a asp-action="Update" asp-controller="Product">Update</a>
+            <a asp-action="Add" asp-controller="Product">Add</a>
+            <a asp-action="Delete" asp-controller="Product">Delete</a>
+        </nav>
+        
+    </header>
+    <div>
+        @RenderBody()
+    </div>
+</body>
+</html>
